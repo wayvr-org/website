@@ -58,15 +58,5 @@ There's a `Load` button on the bottom-right of the keyboard. Press it after swit
 
 Some desktop environments (notably KDE) don't allow us to read the system keyboard layout. 
 
-In these cases, there's a layout button on top of the num pad that can be used.
+In these cases, there's a button on top of the num pad that can be used to switch keyboard layouts. The layouts are configurable via settings.
 
-Set up your `~/.config/wayvr/conf.d/keymap.yaml` with the layouts you'll be using, example:
-
-```yaml
-keyboard_layouts:
-  - pl
-  - ru
-  - us(dvorak)
-```
-
-Format is either `layout` or `layout(variant)`. For a list of possible options, see `man xkeyboard-config`.
