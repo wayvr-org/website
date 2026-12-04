@@ -14,5 +14,4 @@ markup:
 params:
   BookTheme: 'dark'
   BookSection: 'docs'
-  BookLogo: 'icon.webp'
-  BookFavicon: 'icon.webp'
+  BookLogo: 'favicon.png'
