@@ -27,6 +27,33 @@ body {
 	align-items: center;
 }
 
+.w_install_input {
+	position: absolute;
+	width: 0;
+	height: 0;
+	opacity: 0;
+	pointer-events: none;
+	margin: 0;
+}
+
+.w_install_panel {
+	display: none;
+	flex-direction: column;
+	gap: 8px;
+	width: 100%;
+	max-width: 800px;
+	margin-top: 16px;
+}
+
+#w-install-script:checked ~ .w_install_panel--script {
+	display: flex;
+}
+
+#w-install-script:checked ~ .w_landing_buttons [for="w-install-script"] {
+	background: rgb(50, 150, 200);
+	border-color: #fff;
+}
+
 .w_neon_border {
 	background-color: rgba(0, 30, 60, 0.75);
 	padding: 16px;
@@ -72,39 +99,45 @@ body {
 }
 
 .w_button_image {
-	width: 32px;
-	height: 32px;
+	width: 42px;
+	height: 42px;
 }
 
 .w_button_text {
 	color: #fff !important;
+	text-align: center;
+	line-height: 120%;
 }
 
-.w_landing_button {
+.w_landing_button,
+button {
 	padding: 8px 16px 8px 16px;
 	min-width: 256px;
 	min-height: 48px;
 	border-radius: 8px;
 	font-size: 1.25em;
 	display: flex;
-	gap: 16px;
+	flex-direction: column;
+	gap: 8px;
 	align-items: center;
 	justify-content: center;
 	text-shadow: 1px 1px rgba(0, 0, 0, 1);
 	flex-grow: 1;
-
-	border: 2px solid rgb(100, 225, 255);
-
-	background: linear-gradient(
-		0deg,
-		rgb(30, 100, 150) 0%,
-		rgb(31, 180, 255) 100%
-	);
+	height: 100%;
+	border: 2px solid rgb(100, 150, 200);
+	background: linear-gradient(0deg, rgb(20, 50, 90) 0%, rgb(40, 90, 140) 100%);
 }
 
-.w_landing_button:hover {
+.w_buttons_horiz {
+	display: flex;
+	gap: 4px;
+	flex-wrap: wrap;
+}
+
+.w_landing_button:hover,
+button:hover {
 	cursor: pointer;
-	background: rgb(50, 200, 255);
+	background: rgb(50, 120, 160);
 }
 
 .w_black_section h1 {

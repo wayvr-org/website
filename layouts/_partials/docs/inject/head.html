@@ -1,4 +1,12 @@
 <script>
+	function copy_to_clipboard(id_code, id_button) {
+		const el_code = document.getElementById(id_code);
+		const el_button = document.getElementById(id_button);
+		console.log(el_code.innerText);
+		navigator.clipboard.writeText(el_code.innerText);
+		el_button.innerText = "Copied!";
+	}
+
 	window.addEventListener(
 		"scroll",
 		() => {
