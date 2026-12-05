@@ -30,10 +30,16 @@ description: "Install WayVR via AppImage, AUR, Homebrew-XR, Nix, or other packag
 ![Steam Frame logo](/icons/steam_frame.webp)
 ![Tux](/icons/tux.webp)
 
-Download [Installation script](https://raw.githubusercontent.com/wayvr-org/wayvr/refs/heads/main/install.sh) from Github, or run this from your terminal:
+Download [Installation script](https://wayvr.org/install.sh), or run this from your terminal:
 
 ```sh
-curl -fsSl https://raw.githubusercontent.com/wayvr-org/wayvr/refs/heads/main/install.sh | bash
+curl -fsSl https://wayvr.org/install.sh | bash
+```
+
+To uninstall:
+
+```
+curl -fsSl https://wayvr.org/install.sh | bash -s -- --uninstall
 ```
 
 # Community-maintained packages
