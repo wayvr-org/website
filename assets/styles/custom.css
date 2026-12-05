@@ -67,11 +67,44 @@ body {
 .w_landing_screenshot {
 	width: 800px;
 	max-width: 100%;
+	border: 2px solid #008cff55;
+	border-radius: 8px;
+}
+
+.w_button_image {
+	width: 32px;
+	height: 32px;
+}
+
+.w_button_text {
+	color: #fff !important;
 }
 
 .w_landing_button {
-	width: 256px;
-	height: 64px;
+	padding: 8px 16px 8px 16px;
+	min-width: 256px;
+	min-height: 48px;
+	border-radius: 8px;
+	font-size: 1.25em;
+	display: flex;
+	gap: 16px;
+	align-items: center;
+	justify-content: center;
+	text-shadow: 1px 1px rgba(0, 0, 0, 1);
+	flex-grow: 1;
+
+	border: 2px solid rgb(100, 225, 255);
+
+	background: linear-gradient(
+		0deg,
+		rgb(30, 100, 150) 0%,
+		rgb(31, 180, 255) 100%
+	);
+}
+
+.w_landing_button:hover {
+	cursor: pointer;
+	background: rgb(50, 200, 255);
 }
 
 .w_black_section h1 {
@@ -95,7 +128,6 @@ body {
 
 	border: 2px solid #008cff;
 	background-color: rgba(0, 102, 204, 0.35);
-	color: white !important;
 	width: 100%;
 }
 
@@ -108,7 +140,6 @@ body {
 	width: fit-content;
 	justify-content: center;
 	gap: 8px;
-	margin-top: 16px;
 	flex-wrap: wrap;
 }
 
