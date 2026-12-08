@@ -91,6 +91,12 @@ layout: landing
       </div>
       <!-- only one panel at least for now -->
       <div class="w_install_panel w_neon_border w_install_panel--script">
+        <blockquote class="book-hint note">
+          Note: WayVR can only display apps and screens running on the device
+          on which it's installed. If you're streaming to the Steam Frame from
+          a PC (with e.g. WiVRn) and want to view apps on the PC, you should
+          install WayVR on the PC.
+        </blockquote>
         <span>
           Download <a href="https://raw.githubusercontent.com/wayvr-org/wayvr/refs/heads/main/install.sh">Installation script</a>, or run this from your terminal:
         </span>

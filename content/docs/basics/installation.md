@@ -30,6 +30,11 @@ description: "Install WayVR via AppImage, AUR, Homebrew-XR, Nix, or other packag
 ![Steam Frame logo](/icons/steam_frame.webp)
 ![Tux](/icons/tux.webp)
 
+> [!note]
+> Note: WayVR can only display apps and screens running on the device on which
+> it's installed. If you're streaming to the Steam Frame from a PC (with e.g.
+> WiVRn) and want to view apps on the PC, you should install WayVR on the PC.
+
 Download [Installation script](https://wayvr.org/install.sh), or run this from your terminal:
 
 ```sh
