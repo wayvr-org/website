@@ -2,7 +2,7 @@
 title: "Installation"
 bookIcon: "download"
 weight: 2
-description: "Install WayVR via AppImage, AUR, Homebrew-XR, Nix, or other package sources."
+description: "Install WayVR via AppImage, AUR, Nix, or other package sources."
 ---
 
 # Official Installation Methods
@@ -53,13 +53,6 @@ curl -fsSl https://wayvr.org/install.sh | bash -s -- --uninstall
   <img src="/icons/gentoo.webp"/>
   <span>
     <b>Gentoo Linux (Guru)</b>: <code>app-misc/wayvr</code>
-  </span>
-</span>
-
-<span style="display: flex; align-items: center; gap: 8px">
-  <img src="/icons/homebrew.webp"/>
-  <span>
-    <a href="https://tangled.org/matrixfurry.com/homebrew-xr"><b>Homebrew-XR</b></a>: <code>wayvr</code> package - Any distro
   </span>
 </span>
 
