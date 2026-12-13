@@ -65,7 +65,6 @@ layout: landing
               <img class="w_button_image" src="/icons/arch.webp"/>
               <img class="w_button_image" src="/icons/gentoo.webp"/>
               <img class="w_button_image" src="/icons/nixos.webp"/>
-              <img class="w_button_image" src="/icons/homebrew.webp"/>
             </span>
             <span class="w_button_text">
               <b>Distro packages</b>
